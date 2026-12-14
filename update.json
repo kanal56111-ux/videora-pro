@@ -1,0 +1,29 @@
+{
+ "version": "1.0.0",
+ "date": "2026-12-15",
+ "notes": [
+  "Farqlisini toping — yangi Pro dizayni",
+  "Kunduzgi va qorong'i rejim, matn rangi",
+  "Ilova o'zi yangilanadi"
+ ],
+ "apk": {
+  "ver": "1.0.0",
+  "code": 7,
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro.apk?v=1.0.0",
+  "size": 76119197,
+  "sha256": "872974d9ad76f566e75cf791050ddc12cb8f30e927717628d9c49604614ec84d"
+ },
+ "web": {
+  "ver": "1.0.0",
+  "minCode": 7,
+  "url": "https://kanal56111-ux.github.io/videora-pro/web/1.0.0.zip",
+  "size": 1452957,
+  "sha256": "144794c9ca73c14ff756ab214db37baa81e44d8c3d9682d211ef1d130184f802",
+  "sig": "MEUCIBIf3LxUpGi3WKAhqb6lDWo29kceoUETguUQIo19xNtIAiEA3Sm9voJRm43RbY4L+Mb0DPhd86HEv5FkpigbBKpFm94="
+ },
+ "pc": {
+  "ver": "1.0.0",
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro-kompyuter.zip?v=1.0.0",
+  "page": "https://kanal56111-ux.github.io/videora-pro/"
+ }
+}
