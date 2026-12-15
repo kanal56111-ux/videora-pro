@@ -1,28 +1,28 @@
 {
- "version": "1.1.0",
+ "version": "1.1.2",
  "date": "2026-12-15",
  "notes": [
-  "Yangi Neon dizayn: rasmli katta kartalar",
-  "Quiz Pro: qidiruv, toifalar, sevimlilar, 16:9 / 9:16"
+  "Kompyuter versiyasi ham o'zi yangilanadi",
+  "Kompyuterda to'liq oyna"
  ],
  "apk": {
-  "ver": "1.1.0",
+  "ver": "1.1.2",
   "code": 7,
-  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro.apk?v=1.1.0",
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro.apk?v=1.1.2",
   "size": 76456409,
-  "sha256": "338174c01a42d66ba23808a620ae63f61195947fcbe12537fcbd12b8ba2399d2"
+  "sha256": "adc71b363307e46c19057f3cc59df23315f32536e4f57aae9fa3f8632e1d8652"
  },
  "web": {
-  "ver": "1.1.0",
+  "ver": "1.1.2",
   "minCode": 7,
-  "url": "https://kanal56111-ux.github.io/videora-pro/web/1.1.0.zip",
-  "size": 1785213,
-  "sha256": "51cde156dfb2c0a50bb513c0a750d77a743fcb87193e92525c77f6d4aa88d0f6",
-  "sig": "MEUCIQCAV31LnWBv9btR2pd8ssSyYz6PSZjz89I8zaVA3xflnQIgLW2fSw47zrlAa1UcGtUW2LBelKTtZ1say97abUsTb38="
+  "url": "https://kanal56111-ux.github.io/videora-pro/web/1.1.2.zip",
+  "size": 1785306,
+  "sha256": "868679a2d7bbd9c3842fd0005299551ac152fa5de31af62ea20b2af85eed3fd7",
+  "sig": "MEQCIDv24CqHKrAqNzLk/BEfLd0ZvaAdFvu+I4VQhOcv8+iFAiBexOG/H0JjgskcRLGI86QzhTzE+SX377yPDx2GiQXhcw=="
  },
  "pc": {
-  "ver": "1.1.0",
-  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro-kompyuter.zip?v=1.1.0",
+  "ver": "1.1.2",
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro-kompyuter.zip?v=1.1.2",
   "page": "https://kanal56111-ux.github.io/videora-pro/"
  }
 }
