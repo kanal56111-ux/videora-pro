@@ -1,29 +1,28 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "date": "2026-12-15",
  "notes": [
-  "Farqlisini toping — yangi Pro dizayni",
-  "Kunduzgi va qorong'i rejim, matn rangi",
-  "Ilova o'zi yangilanadi"
+  "Yangi Neon dizayn: rasmli katta kartalar",
+  "Quiz Pro: qidiruv, toifalar, sevimlilar, 16:9 / 9:16"
  ],
  "apk": {
-  "ver": "1.0.0",
+  "ver": "1.1.0",
   "code": 7,
-  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro.apk?v=1.0.0",
-  "size": 76119197,
-  "sha256": "872974d9ad76f566e75cf791050ddc12cb8f30e927717628d9c49604614ec84d"
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro.apk?v=1.1.0",
+  "size": 76456409,
+  "sha256": "338174c01a42d66ba23808a620ae63f61195947fcbe12537fcbd12b8ba2399d2"
  },
  "web": {
-  "ver": "1.0.0",
+  "ver": "1.1.0",
   "minCode": 7,
-  "url": "https://kanal56111-ux.github.io/videora-pro/web/1.0.0.zip",
-  "size": 1452957,
-  "sha256": "144794c9ca73c14ff756ab214db37baa81e44d8c3d9682d211ef1d130184f802",
-  "sig": "MEUCIBIf3LxUpGi3WKAhqb6lDWo29kceoUETguUQIo19xNtIAiEA3Sm9voJRm43RbY4L+Mb0DPhd86HEv5FkpigbBKpFm94="
+  "url": "https://kanal56111-ux.github.io/videora-pro/web/1.1.0.zip",
+  "size": 1785213,
+  "sha256": "51cde156dfb2c0a50bb513c0a750d77a743fcb87193e92525c77f6d4aa88d0f6",
+  "sig": "MEUCIQCAV31LnWBv9btR2pd8ssSyYz6PSZjz89I8zaVA3xflnQIgLW2fSw47zrlAa1UcGtUW2LBelKTtZ1say97abUsTb38="
  },
  "pc": {
-  "ver": "1.0.0",
-  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro-kompyuter.zip?v=1.0.0",
+  "ver": "1.1.0",
+  "url": "https://kanal56111-ux.github.io/videora-pro/Videora-Pro-kompyuter.zip?v=1.1.0",
   "page": "https://kanal56111-ux.github.io/videora-pro/"
  }
 }
